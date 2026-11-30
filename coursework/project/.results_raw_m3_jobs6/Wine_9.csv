@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+Wine,9,A_full,0.7963,0.7963,0.000000000,0.145310200,1,1.0
+Wine,9,A_tuned,0.8148,0.8148,0.322012500,0.002098700,1,0.0
+Wine,9,A_grid,0.7963,0.7963,0.000000000,0.327287800,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+Wine,9,A_top_m,0.7963,0.7963,0.322020700,0.012206800,3,0.0+0.01+0.02
+Wine,9,A_bagged,0.7593,0.7593,0.000366100,0.145987200,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+Wine,9,B_best,0.8148,0.8148,62.169571900,0.000913500,1,euclidean
+Wine,9,B_full,0.8148,0.8148,62.169563700,6.452566500,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Wine,9,B_weighted,0.8148,0.8148,62.169595500,6.452568000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Wine,9,B_greedy,0.8148,0.8148,62.169883100,0.000912200,1,euclidean

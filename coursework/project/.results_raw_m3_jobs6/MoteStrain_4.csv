@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+MoteStrain,4,A_full,0.7899,0.7847,0.000000000,0.128619300,1,1.0
+MoteStrain,4,A_tuned,0.8331,0.8261,0.007807900,0.009713400,1,0.0
+MoteStrain,4,A_grid,0.8235,0.8162,0.000000000,0.345435900,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+MoteStrain,4,A_top_m,0.8331,0.8261,0.007813200,0.030742000,3,0.0+0.01+0.02
+MoteStrain,4,A_bagged,0.7652,0.7544,0.000359300,0.130896200,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+MoteStrain,4,B_best,0.8331,0.8261,1.236903100,0.006933000,1,euclidean
+MoteStrain,4,B_full,0.8770,0.8725,1.236896800,7.766762000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+MoteStrain,4,B_weighted,0.8810,0.8770,1.236933600,7.766991500,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+MoteStrain,4,B_greedy,0.8331,0.8261,1.237264500,0.006933300,1,euclidean

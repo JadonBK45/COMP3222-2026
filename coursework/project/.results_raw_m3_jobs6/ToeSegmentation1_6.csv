@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+ToeSegmentation1,6,A_full,0.7500,0.7426,0.000000000,0.635637000,1,1.0
+ToeSegmentation1,6,A_tuned,0.6667,0.6630,0.185593000,0.005953100,1,0.0
+ToeSegmentation1,6,A_grid,0.7105,0.7000,0.000000000,1.270936300,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+ToeSegmentation1,6,A_top_m,0.6842,0.6787,0.185606300,0.111886700,3,0.0+0.01+0.1
+ToeSegmentation1,6,A_bagged,0.7237,0.7144,0.000340700,0.636345900,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+ToeSegmentation1,6,B_best,0.8202,0.8130,45.333549000,1.214031500,1,lcss
+ToeSegmentation1,6,B_full,0.7675,0.7560,45.333540000,33.905775200,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+ToeSegmentation1,6,B_weighted,0.8158,0.8069,45.333566500,33.905562000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+ToeSegmentation1,6,B_greedy,0.8202,0.8130,45.333793800,1.214029800,1,lcss

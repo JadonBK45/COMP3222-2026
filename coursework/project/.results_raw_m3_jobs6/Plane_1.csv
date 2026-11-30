@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+Plane,1,A_full,1.0000,1.0000,0.000000000,0.156031400,1,1.0
+Plane,1,A_tuned,0.9905,0.9911,0.307161900,0.011532400,1,0.03
+Plane,1,A_grid,0.9905,0.9911,0.000000000,0.359601300,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+Plane,1,A_top_m,0.9905,0.9911,0.307168100,0.053292100,3,0.03+0.05+0.075
+Plane,1,A_bagged,1.0000,1.0000,0.000324700,0.156763100,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+Plane,1,B_best,0.9905,0.9911,68.844551800,0.011532500,1,dtw
+Plane,1,B_full,1.0000,1.0000,68.844545300,7.929183700,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Plane,1,B_weighted,1.0000,1.0000,68.844583000,7.929211600,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Plane,1,B_greedy,0.9905,0.9911,68.844943900,0.011531900,1,dtw

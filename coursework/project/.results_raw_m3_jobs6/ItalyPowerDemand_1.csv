@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+ItalyPowerDemand,1,A_full,0.9329,0.9331,0.000000000,0.033654500,1,1.0
+ItalyPowerDemand,1,A_tuned,0.9631,0.9631,0.010367300,0.012023300,1,0.0
+ItalyPowerDemand,1,A_grid,0.9534,0.9534,0.000000000,0.163862700,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+ItalyPowerDemand,1,A_top_m,0.9631,0.9631,0.010372500,0.037775800,3,0.0+0.01+0.02
+ItalyPowerDemand,1,A_bagged,0.9145,0.9147,0.000389500,0.037110800,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+ItalyPowerDemand,1,B_best,0.9689,0.9689,1.067203700,0.031520300,1,ddtw
+ItalyPowerDemand,1,B_full,0.9446,0.9447,1.067197100,1.498404200,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+ItalyPowerDemand,1,B_weighted,0.9563,0.9563,1.067225900,1.498414000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+ItalyPowerDemand,1,B_greedy,0.9689,0.9689,1.067486500,0.031519700,1,ddtw

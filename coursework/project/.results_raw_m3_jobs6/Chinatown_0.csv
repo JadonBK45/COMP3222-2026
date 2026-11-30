@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+Chinatown,0,A_full,0.9738,0.9786,0.000000000,0.004968700,1,1.0
+Chinatown,0,A_tuned,0.9446,0.9287,0.003161900,0.002364700,1,0.0
+Chinatown,0,A_grid,0.9738,0.9753,0.000000000,0.028269400,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+Chinatown,0,A_top_m,0.9446,0.9287,0.003167400,0.007268000,3,0.0+0.01+0.02
+Chinatown,0,A_bagged,0.9767,0.9806,0.000391200,0.005628700,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+Chinatown,0,B_best,0.9446,0.9287,0.132790100,0.003306800,1,euclidean
+Chinatown,0,B_full,0.9592,0.9620,0.132782800,0.200293400,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Chinatown,0,B_weighted,0.9534,0.9480,0.132806100,0.200348100,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Chinatown,0,B_greedy,0.9446,0.9287,0.133089000,0.003306400,1,euclidean

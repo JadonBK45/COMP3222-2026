@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+SmoothSubspace,9,A_full,0.8333,0.8333,0.000000000,0.006796400,1,1.0
+SmoothSubspace,9,A_tuned,0.9533,0.9533,0.029186600,0.004210500,1,0.075
+SmoothSubspace,9,A_grid,0.9667,0.9667,0.000000000,0.044190800,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+SmoothSubspace,9,A_top_m,0.9533,0.9533,0.029193200,0.012753000,3,0.075+0.1+0.0
+SmoothSubspace,9,A_bagged,0.8400,0.8400,0.000279900,0.007543800,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+SmoothSubspace,9,B_best,0.9800,0.9800,1.915740200,0.014431900,1,erp
+SmoothSubspace,9,B_full,0.9933,0.9933,1.915732400,0.209192600,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+SmoothSubspace,9,B_weighted,0.9933,0.9933,1.915780400,0.209184600,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+SmoothSubspace,9,B_greedy,0.9800,0.9800,1.916183700,0.014431000,1,erp

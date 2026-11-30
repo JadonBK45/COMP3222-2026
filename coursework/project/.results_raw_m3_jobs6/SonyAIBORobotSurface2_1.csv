@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+SonyAIBORobotSurface2,1,A_full,0.8216,0.7801,0.000000000,0.080172900,1,1.0
+SonyAIBORobotSurface2,1,A_tuned,0.8468,0.8073,0.008463600,0.008255000,1,0.0
+SonyAIBORobotSurface2,1,A_grid,0.8206,0.7798,0.000000000,0.226859200,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+SonyAIBORobotSurface2,1,A_top_m,0.8468,0.8073,0.008469300,0.047878900,3,0.0+0.01+0.2
+SonyAIBORobotSurface2,1,A_bagged,0.8248,0.7811,0.000308400,0.081966800,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+SonyAIBORobotSurface2,1,B_best,0.8017,0.7562,1.347625900,0.210833500,1,erp
+SonyAIBORobotSurface2,1,B_full,0.8573,0.8199,1.347618500,4.897911300,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+SonyAIBORobotSurface2,1,B_weighted,0.8458,0.8049,1.347645000,4.897933100,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+SonyAIBORobotSurface2,1,B_greedy,0.8846,0.8680,1.347973200,0.216115400,2,erp+euclidean

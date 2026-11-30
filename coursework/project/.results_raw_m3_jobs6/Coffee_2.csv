@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+Coffee,2,A_full,0.9286,0.9231,0.000000000,0.050485300,1,1.0
+Coffee,2,A_tuned,0.9286,0.9231,0.099514100,0.000782500,1,0.0
+Coffee,2,A_grid,0.9286,0.9231,0.000000000,0.112282900,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+Coffee,2,A_top_m,0.9286,0.9231,0.099521300,0.009395500,3,0.0+0.03+0.05
+Coffee,2,A_bagged,0.9643,0.9615,0.000304800,0.050668500,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+Coffee,2,B_best,0.9643,0.9667,24.253466100,0.075435300,1,ddtw
+Coffee,2,B_full,0.9286,0.9231,24.253450000,3.555458000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Coffee,2,B_weighted,0.9286,0.9231,24.253477100,3.555468500,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+Coffee,2,B_greedy,0.9643,0.9667,24.253694300,0.075433000,1,ddtw

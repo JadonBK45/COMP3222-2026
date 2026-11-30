@@ -1,0 +1,10 @@
+dataset,resample,strategy,accuracy,balanced_accuracy,train_time,predict_time,n_classifiers,selected
+GunPoint,0,A_full,0.9067,0.9070,0.000000000,0.155557800,1,1.0
+GunPoint,0,A_tuned,0.9133,0.9136,0.086253900,0.003126700,1,0.0
+GunPoint,0,A_grid,0.9667,0.9666,0.000000000,0.304043500,10,0.0+0.01+0.02+0.03+0.05+0.075+0.1+0.15+0.2+1.0
+GunPoint,0,A_top_m,0.9200,0.9202,0.086245200,0.019032100,3,0.0+0.05+0.01
+GunPoint,0,A_bagged,0.9067,0.9070,0.000325000,0.155996200,10,1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0
+GunPoint,0,B_best,1.0000,1.0000,18.064253900,0.185091700,1,ddtw
+GunPoint,0,B_full,0.9867,0.9867,18.064247500,5.691297100,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+GunPoint,0,B_weighted,0.9933,0.9934,18.064279100,5.691304000,8,euclidean+dtw+ddtw+wdtw+lcss+erp+msm+twe
+GunPoint,0,B_greedy,1.0000,1.0000,18.064614900,0.185091100,1,ddtw
